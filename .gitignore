@@ -1,0 +1,48 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Odoo
+/filestore/
+/sessions/
+/.local/
+*.log
+*.pot
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+*.sql
+*.dump
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+*.override.yml
+
+# Node (for Odoo assets)
+node_modules/
+/static/src/lib/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Uploads & generated
+/web/static/
